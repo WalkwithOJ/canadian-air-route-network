@@ -1,0 +1,205 @@
+code,name,city,community_unweighted,community_weighted
+YAM,Sault Ste Marie Airport,Sault Sainte Marie,0,0
+YAY,St. Anthony Airport,St. Anthony,1,5
+YBC,Baie Comeau Airport,Baie Comeau,2,2
+YBG,CFB Bagotville,Bagotville,2,2
+YBK,Baker Lake Airport,Baker Lake,3,3
+YBL,Campbell River Airport,Campbell River,4,4
+YBR,Brandon Municipal Airport,Brandon,4,4
+YCB,Cambridge Bay Airport,Cambridge Bay,4,7
+YCD,Nanaimo Airport,Nanaimo,4,4
+YCG,Castlegar/West Kootenay Regional Airport,Castlegar,4,4
+YCL,Charlo Airport,Charlo,2,5
+YCO,Kugluktuk Airport,Coppermine,4,7
+YCY,Clyde River Airport,Clyde River,5,6
+YZS,Coral Harbour Airport,Coral Harbour,3,3
+YDF,Deer Lake Airport,Deer Lake,1,5
+YDQ,Dawson Creek Airport,Dawson Creek,4,4
+YEG,Edmonton International Airport,Edmonton,4,7
+YEK,Arviat Airport,Eskimo Point,3,3
+YEV,Inuvik Mike Zubko Airport,Inuvik,6,7
+YFB,Iqaluit Airport,Iqaluit,5,6
+YFC,Fredericton Airport,Fredericton,1,5
+YFO,Flin Flon Airport,Flin Flon,3,3
+YFS,Fort Simpson Airport,Fort Simpson,4,7
+YGK,Kingston Norman Rogers Airport,Kingston,1,5
+YGL,La Grande Rivière Airport,La Grande Riviere,7,8
+YGP,Gaspé (Michel-Pouliot) Airport,Gaspe,2,2
+YGR,Îles-de-la-Madeleine Airport,Iles De La Madeleine,2,2
+YHD,Dryden Regional Airport,Dryden,8,9
+YHI,Ulukhaktok Holman Airport,Holman Island,6,7
+YHK,Gjoa Haven Airport,Gjoa Haven,4,7
+YHM,John C. Munro Hamilton International Airport,Hamilton,1,5
+YHU,Montréal / Saint-Hubert Airport,Montreal,2,2
+YHY,Hay River / Merlyn Carter Airport,Hay River,4,7
+YHZ,Halifax / Stanfield International Airport,Halifax,1,5
+YIO,Pond Inlet Airport,Pond Inlet,5,6
+YJT,Stephenville Airport,Stephenville,1,5
+YKA,Kamloops Airport,Kamloops,4,4
+YKF,Waterloo Airport,Waterloo,4,4
+YKL,Schefferville Airport,Schefferville,2,2
+YLL,Lloydminster Airport,Lloydminster,4,4
+YLW,Kelowna International Airport,Kelowna,4,4
+YMM,Fort McMurray Airport,Fort Mcmurray,4,7
+YMO,Moosonee Airport,Moosonee,0,0
+YNA,Natashquan Airport,Natashquan,9,1
+YOJ,High Level Airport,High Level,4,7
+YOW,Ottawa Macdonald-Cartier International Airport,Ottawa,1,5
+YPL,Pickle Lake Airport,Pickle Lake,0,0
+YPN,Port Menier Airport,Port Menier,2,2
+YPR,Prince Rupert Airport,Prince Pupert,4,4
+YPY,Fort Chipewyan Airport,Fort Chipewyan,4,7
+YQB,Quebec Jean Lesage International Airport,Quebec,2,2
+YQF,Red Deer Regional Airport,Red Deer Industrial,4,4
+YQG,Windsor Airport,Windsor,2,0
+YQK,Kenora Airport,Kenora,8,9
+YQL,Lethbridge County Airport,Lethbridge,4,4
+YQM,Greater Moncton International Airport,Moncton,1,5
+YQQ,Comox Airport,Comox,4,4
+YQR,Regina International Airport,Regina,4,5
+YQT,Thunder Bay Airport,Thunder Bay,0,0
+YQU,Grande Prairie Airport,Grande Prairie,4,4
+YQX,Gander International Airport,Gander,1,5
+YQY,Sydney / J.A. Douglas McCurdy Airport,Sydney,1,5
+YQZ,Quesnel Airport,Quesnel,4,4
+YRB,Resolute Bay Airport,Resolute,5,6
+YRT,Rankin Inlet Airport,Rankin Inlet,3,3
+YSB,Sudbury Airport,Sudbury,0,0
+YSJ,Saint John Airport,St. John,1,5
+YSM,Fort Smith Airport,Fort Smith,4,7
+YSY,Sachs Harbour (David Nasogaluak Jr. Saaryuaq) Airport,Sachs Harbour,6,7
+YTE,Cape Dorset Airport,Cape Dorset,5,6
+YTH,Thompson Airport,Thompson,3,3
+YTS,Timmins/Victor M. Power,Timmins,0,0
+YTZ,Billy Bishop Toronto City Centre Airport,Toronto,2,0
+YUB,Tuktoyaktuk Airport,Tuktoyaktuk,6,7
+YUL,Montreal / Pierre Elliott Trudeau International Airport,Montreal,2,2
+YUT,Repulse Bay Airport,Repulse Bay,3,3
+YUX,Hall Beach Airport,Hall Beach,5,6
+YUY,Rouyn Noranda Airport,Rouyn,2,2
+YVM,Qikiqtarjuaq Airport,Broughton Island,5,6
+YVO,Val-d'Or Airport,Val D'or,2,2
+YVP,Kuujjuaq Airport,Quujjuaq,7,8
+YVQ,Norman Wells Airport,Norman Wells,6,7
+YVR,Vancouver International Airport,Vancouver,4,4
+YWG,Winnipeg / James Armstrong Richardson International Airport,Winnipeg,3,3
+YWK,Wabush Airport,Wabush,2,2
+YWL,Williams Lake Airport,Williams Lake,4,4
+YXC,Cranbrook/Canadian Rockies International Airport,Cranbrook,4,4
+YXE,Saskatoon John G. Diefenbaker International Airport,Saskatoon,4,3
+YXH,Medicine Hat Airport,Medicine Hat,4,4
+YXJ,Fort St John Airport,Fort Saint John,4,4
+YXL,Sioux Lookout Airport,Sioux Lookout,8,9
+YXP,Pangnirtung Airport,Pangnirtung,5,6
+YXS,Prince George Airport,Prince George,4,4
+YXT,Northwest Regional Airport Terrace-Kitimat,Terrace,4,4
+YXU,London Airport,London,1,3
+YXX,Abbotsford Airport,Abbotsford,4,4
+YXY,Whitehorse / Erik Nielsen International Airport,Whitehorse,4,4
+YYB,North Bay Jack Garland Airport,North Bay,0,0
+YYC,Calgary International Airport,Calgary,4,4
+YYD,Smithers Airport,Smithers,4,4
+YYE,Fort Nelson Airport,Fort Nelson,4,4
+YYF,Penticton Airport,Penticton,4,4
+YYG,Charlottetown Airport,Charlottetown,1,5
+YYH,Taloyoak Airport,Spence Bay,4,7
+YYJ,Victoria International Airport,Victoria,4,4
+YYQ,Churchill Airport,Churchill,3,3
+YYR,Goose Bay Airport,Goose Bay,1,5
+YYT,St. John's International Airport,St. John's,1,5
+YYU,Kapuskasing Airport,Kapuskasing,0,0
+YYY,Mont Joli Airport,Mont Joli,2,2
+YYZ,Lester B. Pearson International Airport,Toronto,1,5
+YZF,Yellowknife Airport,Yellowknife,4,7
+YZP,Sandspit Airport,Sandspit,4,4
+YZR,Chris Hadfield Airport,Sarnia,1,5
+YZT,Port Hardy Airport,Port Hardy,4,4
+YZV,Sept-Îles Airport,Sept-iles,2,2
+ZFM,Fort Mcpherson Airport,Fort Mcpherson,6,7
+YWJ,Déline Airport,Deline,6,7
+ZFN,Tulita Airport,Tulita,6,7
+YGH,Fort Good Hope Airport,Fort Good Hope,6,7
+YPC,Paulatuk (Nora Aliqatchialuk Ruben) Airport,Paulatuk,6,7
+YAA,Anahim Lake Airport,Anahim Lake,4,4
+YRG,Rigolet Airport,Rigolet,1,5
+YLE,Whatì Airport,Whatì,4,7
+SUR,Summer Beaver Airport,Summer Beaver,8,9
+YAX,Wapekeka Airport,Angling Lake,8,9
+WNN,Wunnumin Lake Airport,Wunnumin Lake,8,9
+YNO,North Spirit Lake Airport,North Spirit Lake,8,9
+XBE,Bearskin Lake Airport,Bearskin Lake,8,9
+KIF,Kingfisher Lake Airport,Kingfisher Lake,8,9
+YOG,Ogoki Post Airport,Ogoki Post,0,0
+YHP,Poplar Hill Airport,Poplar Hill,8,9
+YKU,Chisasibi Airport,Chisasibi,2,2
+ZTB,Tête-à-la-Baleine Airport,Tête-à-la-Baleine,9,1
+ZLT,La Tabatière Airport,La Tabatière,9,1
+YAC,Cat Lake Airport,Cat Lake,8,9
+YAG,Fort Frances Municipal Airport,Fort Frances,8,9
+XKS,Kasabonika Airport,Kasabonika,8,9
+YKG,Kangirsuk Airport,Kangirsuk,7,8
+YAT,Attawapiskat Airport,Attawapiskat,0,0
+YBX,Lourdes de Blanc Sablon Airport,Lourdes-De-Blanc-Sablon,1,5
+YCS,Chesterfield Inlet Airport,Chesterfield Inlet,3,3
+YDP,Nain Airport,Nain,1,5
+YER,Fort Severn Airport,Fort Severn,8,9
+YFA,Fort Albany Airport,Fort Albany,0,0
+YFH,Fort Hope Airport,Fort Hope,0,0
+YMN,Makkovik Airport,Makkovik,1,5
+YGT,Igloolik Airport,Igloolik,5,6
+YGW,Kuujjuarapik Airport,Kuujjuarapik,7,8
+YGX,Gillam Airport,Gillam,3,3
+YGZ,Grise Fiord Airport,Grise Fiord,5,6
+YQC,Quaqtaq Airport,Quaqtaq,7,8
+YNS,Nemiscau Airport,Nemiscau,2,2
+YHO,Hopedale Airport,Hopedale,1,5
+YHR,Chevery Airport,Chevery,9,1
+YIK,Ivujivik Airport,Ivujivik,7,8
+AKV,Akulivik Airport,Akulivik,7,8
+YKQ,Waskaganish Airport,Waskaganish,2,2
+YPJ,Aupaluk Airport,Aupaluk,7,8
+YLC,Kimmirut Airport,Kimmirut,5,6
+YLH,Lansdowne House Airport,Lansdowne House,0,0
+XGR,Kangiqsualujjuaq (Georges River) Airport,Kangiqsualujjuaq,7,8
+YMT,Chapais Airport,Chibougamau,2,2
+YUD,Umiujaq Airport,Umiujaq,7,8
+YNC,Wemindji Airport,Wemindji,2,2
+YPH,Inukjuak Airport,Inukjuak,7,8
+YPM,Pikangikum Airport,Pikangikum,8,9
+YPO,Peawanuck Airport,Peawanuck,0,0
+YPW,Powell River Airport,Powell River,4,4
+YQD,The Pas Airport,The Pas,3,3
+YRA,Rae Lakes Airport,Gamètì,4,7
+YRL,Red Lake Airport,Red Lake,8,9
+YSK,Sanikiluaq Airport,Sanikiluaq,7,8
+YTL,Big Trout Lake Airport,Big Trout Lake,8,9
+YVZ,Deer Lake Airport,Deer Lake,8,9
+YWP,Webequie Airport,Webequie,0,0
+YXN,Whale Cove Airport,Whale Cove,3,3
+YZG,Salluit Airport,Salluit,7,8
+ZBF,Bathurst Airport,Bathurst,2,2
+ZEM,Eastmain River Airport,Eastmain River,2,2
+ZKE,Kashechewan Airport,Kashechewan,0,0
+MSA,Muskrat Dam Airport,Muskrat Dam,8,9
+ZMT,Masset Airport,Masset,4,4
+ZPB,Sachigo Lake Airport,Sachigo Lake,8,9
+ZRJ,Round Lake (Weagamow Lake) Airport,Round Lake,8,9
+ZSJ,Sandy Lake Airport,Sandy Lake,8,9
+ZUM,Churchill Falls Airport,Churchill Falls,2,5
+YPX,Puvirnituq Airport,Puvirnituq,7,8
+YTQ,Tasiujaq Airport,Tasiujaq,7,8
+QBC,Bella Coola Airport,Bella Coola,4,4
+YVB,Bonaventure Airport,Bonaventure,2,2
+YIF,St Augustin Airport,St-Augustin,9,1
+YNP,Natuashish Airport,Natuashish,1,5
+YSO,Postville Airport,Postville,1,5
+YWB,Kangiqsujuaq (Wakeham Bay) Airport,Kangiqsujuaq,7,8
+YGV,Havre St Pierre Airport,Havre-Saint-Pierre,2,2
+YOP,Rainbow Lake Airport,Rainbow Lake,4,7
+YFJ,Wekweètì Airport,Wekweeti,4,7
+ZGS,La Romaine Airport,La Romaine,9,1
+ZKG,Kegaska Airport,Kegaska,9,1
+YZZ,Trail Airport,Trail,4,4
+YAB,Old Arctic Bay Airport,Arctic Bay,5,6
+KEW,Keewaywin Airport,Keewaywin,8,9
+YSG,Lutselk'e Airport,Lutselk'e,4,7

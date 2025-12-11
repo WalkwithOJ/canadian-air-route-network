@@ -1,0 +1,431 @@
+Name,City,Country,IATA,ICAO,Latitude,Longitude,Altitude,Timezone,DST,Timezone.1,code
+Sault Ste Marie Airport,Sault Sainte Marie,Canada,YAM,CYAM,46.48500061,-84.50939941,630,-5,A,America/Toronto,YAM
+Winnipeg / St. Andrews Airport,Winnipeg,Canada,\N,CYAV,50.0564003,-97.03250122,760,-6,A,America/Winnipeg,\N
+Halifax / CFB Shearwater Heliport,Halifax,Canada,\N,CYAW,44.639702,-63.499401,144,-4,A,America/Halifax,\N
+St. Anthony Airport,St. Anthony,Canada,YAY,CYAY,51.39189911,-56.08309937,108,-3.5,A,America/St_Johns,YAY
+Tofino / Long Beach Airport,Tofino,Canada,YAZ,CYAZ,49.079833,-125.775583,80,-8,A,America/Vancouver,YAZ
+Kugaaruk Airport,Pelly Bay,Canada,YBB,CYBB,68.534401,-89.808098,56,-7,A,America/Edmonton,YBB
+Baie Comeau Airport,Baie Comeau,Canada,YBC,CYBC,49.13249969,-68.20439911,71,-5,A,America/Toronto,YBC
+CFB Bagotville,Bagotville,Canada,YBG,CYBG,48.33060074,-70.99639893,522,-5,A,America/Toronto,YBG
+Baker Lake Airport,Baker Lake,Canada,YBK,CYBK,64.29889679,-96.07779694,59,-6,A,America/Winnipeg,YBK
+Campbell River Airport,Campbell River,Canada,YBL,CYBL,49.95080185,-125.2710037,346,-8,A,America/Vancouver,YBL
+Brandon Municipal Airport,Brandon,Canada,YBR,CYBR,49.91,-99.951897,1343,-6,A,America/Winnipeg,YBR
+Cambridge Bay Airport,Cambridge Bay,Canada,YCB,CYCB,69.10810089,-105.1380005,90,-7,A,America/Edmonton,YCB
+Nanaimo Airport,Nanaimo,Canada,YCD,CYCD,49.05497022,-123.8698626,92,-8,A,America/Vancouver,YCD
+Castlegar/West Kootenay Regional Airport,Castlegar,Canada,YCG,CYCG,49.29639816,-117.6320038,1624,-8,A,America/Vancouver,YCG
+Miramichi Airport,Chatham,Canada,YCH,CYCH,47.007801,-65.449203,108,-4,A,America/Halifax,YCH
+Charlo Airport,Charlo,Canada,YCL,CYCL,47.990799,-66.330299,132,-4,A,America/Halifax,YCL
+Kugluktuk Airport,Coppermine,Canada,YCO,CYCO,67.816704,-115.143997,74,-7,A,America/Edmonton,YCO
+Coronation Airport,Coronation,Canada,YCT,CYCT,52.07500076,-111.4449997,2595,-7,A,America/Edmonton,YCT
+Chilliwack Airport,Chilliwack,Canada,YCW,CYCW,49.15280151,-121.939003,32,-8,A,America/Vancouver,YCW
+Clyde River Airport,Clyde River,Canada,YCY,CYCY,70.48609924,-68.51670074,87,-5,A,America/Toronto,YCY
+Coral Harbour Airport,Coral Harbour,Canada,YZS,CYZS,64.19329834,-83.35939789,210,-5,A,America/Coral_Harbour,YZS
+Dawson City Airport,Dawson,Canada,YDA,CYDA,64.04309845,-139.128006,1215,-8,A,America/Vancouver,YDA
+Burwash Airport,Burwash,Canada,YDB,CYDB,61.37110138,-139.0410004,2647,-8,A,America/Vancouver,YDB
+Princeton Airport,Princeton,Canada,\N,CYDC,49.4681015,-120.5110016,2298,-8,A,America/Vancouver,\N
+Deer Lake Airport,Deer Lake,Canada,YDF,CYDF,49.21080017,-57.39139938,72,-3.5,A,America/St_Johns,YDF
+Dease Lake Airport,Dease Lake,Canada,YDL,CYDL,58.42219925,-130.0319977,2600,-8,A,America/Vancouver,YDL
+Dauphin Barker Airport,Dauphin,Canada,YDN,CYDN,51.10079956,-100.052002,999,-6,A,America/Winnipeg,YDN
+Dawson Creek Airport,Dawson Creek,Canada,YDQ,CYDQ,55.74229813,-120.1829987,2148,-7,A,America/Dawson_Creek,YDQ
+Edmonton International Airport,Edmonton,Canada,YEG,CYEG,53.30970001,-113.5800018,2373,-7,A,America/Edmonton,YEG
+Arviat Airport,Eskimo Point,Canada,YEK,CYEK,61.09420013,-94.07080078,32,-6,A,America/Winnipeg,YEK
+Estevan Airport,Estevan,Canada,YEN,CYEN,49.21030045,-102.9660034,1905,-6,N,America/Regina,YEN
+Edson Airport,Edson,Canada,YET,CYET,53.57889938,-116.4649963,3043,-7,A,America/Edmonton,YET
+Eureka Airport,Eureka,Canada,YEU,CYEU,79.99469757,-85.81420136,256,-6,A,America/Winnipeg,YEU
+Inuvik Mike Zubko Airport,Inuvik,Canada,YEV,CYEV,68.30419922,-133.4830017,224,-7,A,America/Edmonton,YEV
+Iqaluit Airport,Iqaluit,Canada,YFB,CYFB,63.756402,-68.555801,110,-5,A,America/Toronto,YFB
+Fredericton Airport,Fredericton,Canada,YFC,CYFC,45.8689003,-66.53720093,68,-4,A,America/Halifax,YFC
+Forestville Airport,Forestville,Canada,YFE,CYFE,48.74610138,-69.09719849,293,-5,A,America/Toronto,YFE
+Flin Flon Airport,Flin Flon,Canada,YFO,CYFO,54.67810059,-101.6819992,997,-6,A,America/Winnipeg,YFO
+Fort Resolution Airport,Fort Resolution,Canada,YFR,CYFR,61.18080139,-113.6900024,526,-7,A,America/Edmonton,YFR
+Fort Simpson Airport,Fort Simpson,Canada,YFS,CYFS,61.7602005,-121.2369995,555,-7,A,America/Edmonton,YFS
+Kingston Norman Rogers Airport,Kingston,Canada,YGK,CYGK,44.22529984,-76.59690094,305,-5,A,America/Toronto,YGK
+La Grande Rivière Airport,La Grande Riviere,Canada,YGL,CYGL,53.62530136,-77.70420074,639,-5,A,America/Toronto,YGL
+Gaspé (Michel-Pouliot) Airport,Gaspe,Canada,YGP,CYGP,48.77529907,-64.47859955,112,-5,A,America/Toronto,YGP
+Geraldton Greenstone Regional Airport,Geraldton,Canada,YGQ,CYGQ,49.77830124,-86.93939972,1144,-5,A,America/Toronto,YGQ
+Îles-de-la-Madeleine Airport,Iles De La Madeleine,Canada,YGR,CYGR,47.42470169,-61.77809906,35,-5,A,America/Toronto,YGR
+Hudson Bay Airport,Hudson Bay,Canada,YHB,CYHB,52.81669998,-102.310997,1175,-6,N,America/Regina,YHB
+Dryden Regional Airport,Dryden,Canada,YHD,CYHD,49.831699,-92.744202,1354,-6,A,America/Winnipeg,YHD
+Ulukhaktok Holman Airport,Holman Island,Canada,YHI,CYHI,70.76280212,-117.8059998,117,-7,A,America/Edmonton,YHI
+Gjoa Haven Airport,Gjoa Haven,Canada,YHK,CYHK,68.63559723,-95.84970093,152,-7,A,America/Edmonton,YHK
+John C. Munro Hamilton International Airport,Hamilton,Canada,YHM,CYHM,43.17359924,-79.93499756,780,-5,A,America/Toronto,YHM
+Montréal / Saint-Hubert Airport,Montreal,Canada,YHU,CYHU,45.51750183,-73.41690063,90,-5,A,America/Toronto,YHU
+Hay River / Merlyn Carter Airport,Hay River,Canada,YHY,CYHY,60.83969879,-115.7829971,541,-7,A,America/Edmonton,YHY
+Halifax / Stanfield International Airport,Halifax,Canada,YHZ,CYHZ,44.88079834,-63.50859833,477,-4,A,America/Halifax,YHZ
+Atikokan Municipal Airport,Atikokan,Canada,YIB,CYIB,48.77389908,-91.63860321,1408,-5,A,America/Coral_Harbour,YIB
+Pond Inlet Airport,Pond Inlet,Canada,YIO,CYIO,72.6832962,-77.96669769,181,-5,A,America/Toronto,YIO
+St Jean Airport,St. Jean,Canada,YJN,CYJN,45.29439926,-73.28109741,136,-5,A,America/Toronto,YJN
+Stephenville Airport,Stephenville,Canada,YJT,CYJT,48.5442009,-58.54999924,84,-3.5,A,America/St_Johns,YJT
+Kamloops Airport,Kamloops,Canada,YKA,CYKA,50.70220184,-120.4440002,1133,-8,A,America/Vancouver,YKA
+Waterloo Airport,Waterloo,Canada,YKF,CYKF,43.46080017,-80.37860107,1055,-5,A,America/Toronto,YKF
+Schefferville Airport,Schefferville,Canada,YKL,CYKL,54.80530167,-66.80529785,1709,-5,A,America/Toronto,YKL
+Kindersley Airport,Kindersley,Canada,YKY,CYKY,51.51750183,-109.1809998,2277,-6,N,America/Regina,YKY
+Buttonville Municipal Airport,Toronto,Canada,YKZ,CYKZ,43.86220169,-79.37000275,650,-5,A,America/Toronto,YKZ
+Chapleau Airport,Chapleau,Canada,YLD,CYLD,47.81999969,-83.34670258,1470,-5,A,America/Toronto,YLD
+Meadow Lake Airport,Meadow Lake,Canada,YLJ,CYLJ,54.12530136,-108.5230026,1576,-6,N,America/Regina,YLJ
+Lloydminster Airport,Lloydminster,Canada,YLL,CYLL,53.30920029,-110.072998,2193,-7,A,America/Edmonton,YLL
+Alert Airport,Alert,Canada,YLT,CYLT,82.51779938,-62.2806015,100,-5,A,America/Toronto,YLT
+Kelowna International Airport,Kelowna,Canada,YLW,CYLW,49.95610046,-119.3779984,1421,-8,A,America/Vancouver,YLW
+Mayo Airport,Mayo,Canada,YMA,CYMA,63.61640167,-135.8679962,1653,-8,A,America/Vancouver,YMA
+Moose Jaw Air Vice Marshal C. M. McEwen Airport,Moose Jaw,Canada,YMJ,CYMJ,50.33029938,-105.5589981,1892,-6,N,America/Regina,YMJ
+Fort McMurray Airport,Fort Mcmurray,Canada,YMM,CYMM,56.65330124,-111.2220001,1211,-7,A,America/Edmonton,YMM
+Moosonee Airport,Moosonee,Canada,YMO,CYMO,51.29109955,-80.60780334,30,-5,A,America/Toronto,YMO
+Maniwaki Airport,Maniwaki,Canada,YMW,CYMW,46.27280045,-75.99060059,656,-5,A,America/Toronto,YMW
+Montreal International (Mirabel) Airport,Montreal,Canada,YMX,CYMX,45.679501,-74.038696,270,-5,A,America/Toronto,YMX
+Natashquan Airport,Natashquan,Canada,YNA,CYNA,50.18999863,-61.78919983,39,-5,A,America/Toronto,YNA
+Ottawa / Gatineau Airport,Gatineau,Canada,YND,CYND,45.52170181,-75.56359863,211,-5,A,America/Toronto,YND
+Matagami Airport,Matagami,Canada,YNM,CYNM,49.76169968,-77.80280304,918,-5,A,America/Toronto,YNM
+Old Crow Airport,Old Crow,Canada,YOC,CYOC,67.57060242,-139.8390045,824,-8,A,America/Vancouver,YOC
+CFB Cold Lake,Cold Lake,Canada,YOD,CYOD,54.40499878,-110.2789993,1775,-7,A,America/Edmonton,YOD
+High Level Airport,High Level,Canada,YOJ,CYOJ,58.62139893,-117.1650009,1110,-7,A,America/Edmonton,YOJ
+Ottawa Macdonald-Cartier International Airport,Ottawa,Canada,YOW,CYOW,45.32249832,-75.66919708,374,-5,A,America/Toronto,YOW
+Prince Albert Glass Field,Prince Albert,Canada,YPA,CYPA,53.21419907,-105.6729965,1405,-6,N,America/Regina,YPA
+Peace River Airport,Peace River,Canada,YPE,CYPE,56.226898,-117.446999,1873,-7,A,America/Edmonton,YPE
+Southport Airport,Portage-la-prairie,Canada,YPG,CYPG,49.903099,-98.273817,885,-6,A,America/Winnipeg,YPG
+Pitt Meadows Airport,Pitt Meadows,Canada,\N,CYPK,49.21609879,-122.7099991,11,-8,A,America/Vancouver,\N
+Pickle Lake Airport,Pickle Lake,Canada,YPL,CYPL,51.44639969,-90.21420288,1267,-5,A,America/Coral_Harbour,YPL
+Port Menier Airport,Port Menier,Canada,YPN,CYPN,49.83639908,-64.28859711,167,-5,A,America/Toronto,YPN
+Peterborough Airport,Peterborough,Canada,YPQ,CYPQ,44.22999954,-78.36329651,628,-5,A,America/Toronto,YPQ
+Prince Rupert Airport,Prince Pupert,Canada,YPR,CYPR,54.28609848,-130.4450073,116,-8,A,America/Vancouver,YPR
+Fort Chipewyan Airport,Fort Chipewyan,Canada,YPY,CYPY,58.76720047,-111.1169968,761,-7,A,America/Edmonton,YPY
+Muskoka Airport,Muskoka,Canada,YQA,CYQA,44.97470093,-79.30329895,925,-5,A,America/Toronto,YQA
+Quebec Jean Lesage International Airport,Quebec,Canada,YQB,CYQB,46.7911,-71.393303,244,-5,A,America/Toronto,YQB
+Red Deer Regional Airport,Red Deer Industrial,Canada,YQF,CYQF,52.18220139,-113.8939972,2968,-7,A,America/Edmonton,YQF
+Windsor Airport,Windsor,Canada,YQG,CYQG,42.27560043,-82.95559692,622,-5,A,America/Toronto,YQG
+Watson Lake Airport,Watson Lake,Canada,YQH,CYQH,60.11640167,-128.8220062,2255,-8,A,America/Vancouver,YQH
+Kenora Airport,Kenora,Canada,YQK,CYQK,49.78829956,-94.36309814,1332,-6,A,America/Winnipeg,YQK
+Lethbridge County Airport,Lethbridge,Canada,YQL,CYQL,49.63029861,-112.8000031,3048,-7,A,America/Edmonton,YQL
+Greater Moncton International Airport,Moncton,Canada,YQM,CYQM,46.11220169,-64.6785965,232,-4,A,America/Halifax,YQM
+Comox Airport,Comox,Canada,YQQ,CYQQ,49.71080017,-124.887001,84,-8,A,America/Vancouver,YQQ
+Regina International Airport,Regina,Canada,YQR,CYQR,50.43190002,-104.6660004,1894,-6,N,America/Regina,YQR
+Thunder Bay Airport,Thunder Bay,Canada,YQT,CYQT,48.37189865,-89.32389832,653,-5,A,America/Toronto,YQT
+Grande Prairie Airport,Grande Prairie,Canada,YQU,CYQU,55.17969894,-118.8850021,2195,-7,A,America/Edmonton,YQU
+Yorkton Municipal Airport,Yorkton,Canada,YQV,CYQV,51.26470184,-102.461998,1635,-6,N,America/Regina,YQV
+North Battleford Airport,North Battleford,Canada,YQW,CYQW,52.76919937,-108.2440033,1799,-6,N,America/Regina,YQW
+Gander International Airport,Gander,Canada,YQX,CYQX,48.93690109,-54.56809998,496,-3.5,A,America/St_Johns,YQX
+Sydney / J.A. Douglas McCurdy Airport,Sydney,Canada,YQY,CYQY,46.1614,-60.047798,203,-4,A,America/Halifax,YQY
+Quesnel Airport,Quesnel,Canada,YQZ,CYQZ,53.02610016,-122.5100021,1789,-8,A,America/Vancouver,YQZ
+Resolute Bay Airport,Resolute,Canada,YRB,CYRB,74.71690369,-94.9693985,215,-6,A,America/Winnipeg,YRB
+Rivière-du-Loup Airport,Riviere Du Loup,Canada,YRI,CYRI,47.76440048,-69.58470154,427,-5,A,America/Toronto,YRI
+Roberval Airport,Roberval,Canada,YRJ,CYRJ,48.52000046,-72.26560211,586,-5,A,America/Toronto,YRJ
+Rocky Mountain House Airport,Rocky Mountain House,Canada,YRM,CYRM,52.42969894,-114.9039993,3244,-7,A,America/Edmonton,YRM
+Rankin Inlet Airport,Rankin Inlet,Canada,YRT,CYRT,62.81140137,-92.11579895,94,-6,A,America/Winnipeg,YRT
+Sudbury Airport,Sudbury,Canada,YSB,CYSB,46.625,-80.79889679,1141,-5,A,America/Toronto,YSB
+Sherbrooke Airport,Sherbrooke,Canada,YSC,CYSC,45.43859863,-71.69139862,792,-5,A,America/Toronto,YSC
+Saint John Airport,St. John,Canada,YSJ,CYSJ,45.31610107,-65.89029694,357,-4,A,America/Halifax,YSJ
+Fort Smith Airport,Fort Smith,Canada,YSM,CYSM,60.02030182,-111.961998,671,-7,A,America/Edmonton,YSM
+Nanisivik Airport,Nanisivik,Canada,YSR,CYSR,72.982201,-84.613602,2106,-5,A,America/Toronto,YSR
+Summerside Airport,Summerside,Canada,YSU,CYSU,46.44060135,-63.83359909,56,-4,A,America/Halifax,YSU
+Sachs Harbour (David Nasogaluak Jr. Saaryuaq) Airport,Sachs Harbour,Canada,YSY,CYSY,71.99389648,-125.2429962,282,-7,A,America/Edmonton,YSY
+Cape Dorset Airport,Cape Dorset,Canada,YTE,CYTE,64.23000336,-76.52670288,164,-5,A,America/Toronto,YTE
+Thompson Airport,Thompson,Canada,YTH,CYTH,55.80110168,-97.86419678,729,-6,A,America/Winnipeg,YTH
+CFB Trenton,Trenton,Canada,YTR,CYTR,44.1189003,-77.52809906,283,-5,A,America/Toronto,YTR
+Timmins/Victor M. Power,Timmins,Canada,YTS,CYTS,48.56969833,-81.37670136,967,-5,A,America/Toronto,YTS
+Billy Bishop Toronto City Centre Airport,Toronto,Canada,YTZ,CYTZ,43.627499,-79.396202,252,-5,A,America/Toronto,YTZ
+Tuktoyaktuk Airport,Tuktoyaktuk,Canada,YUB,CYUB,69.4332962,-133.026001,15,-7,A,America/Edmonton,YUB
+Montreal / Pierre Elliott Trudeau International Airport,Montreal,Canada,YUL,CYUL,45.47060013,-73.74079895,118,-5,A,America/Toronto,YUL
+Repulse Bay Airport,Repulse Bay,Canada,YUT,CYUT,66.52140045,-86.22470093,80,-6,A,America/Winnipeg,YUT
+Hall Beach Airport,Hall Beach,Canada,YUX,CYUX,68.77610016,-81.2425,30,-5,A,America/Toronto,YUX
+Rouyn Noranda Airport,Rouyn,Canada,YUY,CYUY,48.20610046,-78.83560181,988,-5,A,America/Toronto,YUY
+La Ronge Airport,La Ronge,Canada,YVC,CYVC,55.15140152,-105.262001,1242,-6,N,America/Regina,YVC
+Vermilion Airport,Vermillion,Canada,YVG,CYVG,53.35580063,-110.8239975,2025,-7,A,America/Edmonton,YVG
+Qikiqtarjuaq Airport,Broughton Island,Canada,YVM,CYVM,67.54579926,-64.03140259,21,-5,A,America/Toronto,YVM
+Val-d'Or Airport,Val D'or,Canada,YVO,CYVO,48.05329895,-77.78279877,1107,-5,A,America/Toronto,YVO
+Kuujjuaq Airport,Quujjuaq,Canada,YVP,CYVP,58.09609985,-68.42690277,129,-5,A,America/Toronto,YVP
+Norman Wells Airport,Norman Wells,Canada,YVQ,CYVQ,65.28160095,-126.7979965,238,-7,A,America/Edmonton,YVQ
+Vancouver International Airport,Vancouver,Canada,YVR,CYVR,49.19390106,-123.1839981,14,-8,A,America/Vancouver,YVR
+Buffalo Narrows Airport,Buffalo Narrows,Canada,YVT,CYVT,55.84189987,-108.4179993,1423,-6,N,America/Regina,YVT
+Wiarton Airport,Wiarton,Canada,YVV,CYVV,44.7458,-81.107201,729,-5,A,America/Toronto,YVV
+Petawawa Airport,Petawawa,Canada,YWA,CYWA,45.95220184,-77.31919861,427,-5,A,America/Toronto,YWA
+Winnipeg / James Armstrong Richardson International Airport,Winnipeg,Canada,YWG,CYWG,49.90999985,-97.23989868,783,-6,A,America/Winnipeg,YWG
+Wabush Airport,Wabush,Canada,YWK,CYWK,52.9219017,-66.86440277,1808,-4,A,America/Halifax,YWK
+Williams Lake Airport,Williams Lake,Canada,YWL,CYWL,52.18310165,-122.0540009,3085,-8,A,America/Vancouver,YWL
+Wrigley Airport,Wrigley,Canada,YWY,CYWY,63.20940018,-123.4369965,489,-7,A,America/Edmonton,YWY
+Cranbrook/Canadian Rockies International Airport,Cranbrook,Canada,YXC,CYXC,49.6108017,-115.7819977,3082,-7,A,America/Edmonton,YXC
+Edmonton City Centre (Blatchford Field) Airport,Edmonton,Canada,YXD,CYXD,53.57249832,-113.5210037,2202,-7,A,America/Edmonton,YXD
+Saskatoon John G. Diefenbaker International Airport,Saskatoon,Canada,YXE,CYXE,52.17079926,-106.6999969,1653,-6,N,America/Regina,YXE
+Medicine Hat Airport,Medicine Hat,Canada,YXH,CYXH,50.01890182,-110.7210007,2352,-7,A,America/Edmonton,YXH
+Fort St John Airport,Fort Saint John,Canada,YXJ,CYXJ,56.23809814,-120.7399979,2280,-7,A,America/Dawson_Creek,YXJ
+Sioux Lookout Airport,Sioux Lookout,Canada,YXL,CYXL,50.11389923,-91.90529633,1258,-6,A,America/Winnipeg,YXL
+Pangnirtung Airport,Pangnirtung,Canada,YXP,CYXP,66.14499664,-65.71360016,75,-5,A,America/Toronto,YXP
+Earlton (Timiskaming Regional) Airport,Earlton,Canada,YXR,CYXR,47.69740065,-79.84734535,800,-5,A,America/Toronto,YXR
+Prince George Airport,Prince George,Canada,YXS,CYXS,53.88940048,-122.6790009,2267,-8,A,America/Vancouver,YXS
+Northwest Regional Airport Terrace-Kitimat,Terrace,Canada,YXT,CYXT,54.468498,-128.576009,713,-8,A,America/Vancouver,YXT
+London Airport,London,Canada,YXU,CYXU,43.035599,-81.1539,912,-5,A,America/Toronto,YXU
+Abbotsford Airport,Abbotsford,Canada,YXX,CYXX,49.02529907,-122.3610001,195,-8,A,America/Vancouver,YXX
+Whitehorse / Erik Nielsen International Airport,Whitehorse,Canada,YXY,CYXY,60.70959854,-135.0670013,2317,-8,A,America/Vancouver,YXY
+North Bay Jack Garland Airport,North Bay,Canada,YYB,CYYB,46.363602,-79.422798,1215,-5,A,America/Toronto,YYB
+Calgary International Airport,Calgary,Canada,YYC,CYYC,51.11389923,-114.0199966,3557,-7,A,America/Edmonton,YYC
+Smithers Airport,Smithers,Canada,YYD,CYYD,54.8246994,-127.1829987,1712,-8,A,America/Vancouver,YYD
+Fort Nelson Airport,Fort Nelson,Canada,YYE,CYYE,58.83639908,-122.5970001,1253,-8,A,America/Vancouver,YYE
+Penticton Airport,Penticton,Canada,YYF,CYYF,49.46310043,-119.6019974,1129,-8,A,America/Vancouver,YYF
+Charlottetown Airport,Charlottetown,Canada,YYG,CYYG,46.29000092,-63.12110138,160,-4,A,America/Halifax,YYG
+Taloyoak Airport,Spence Bay,Canada,YYH,CYYH,69.54669952,-93.5766983,92,-7,A,America/Edmonton,YYH
+Victoria International Airport,Victoria,Canada,YYJ,CYYJ,48.64690018,-123.4260025,63,-8,A,America/Vancouver,YYJ
+Lynn Lake Airport,Lynn Lake,Canada,YYL,CYYL,56.86389923,-101.0759964,1170,-6,A,America/Winnipeg,YYL
+Swift Current Airport,Swift Current,Canada,YYN,CYYN,50.29190063,-107.6910019,2680,-6,N,America/Regina,YYN
+Churchill Airport,Churchill,Canada,YYQ,CYYQ,58.73920059,-94.06500244,94,-6,A,America/Winnipeg,YYQ
+Goose Bay Airport,Goose Bay,Canada,YYR,CYYR,53.31919861,-60.42580032,160,-4,A,America/Halifax,YYR
+St. John's International Airport,St. John's,Canada,YYT,CYYT,47.61859894,-52.75189972,461,-3.5,A,America/St_Johns,YYT
+Kapuskasing Airport,Kapuskasing,Canada,YYU,CYYU,49.41389847,-82.46749878,743,-5,A,America/Toronto,YYU
+Armstrong Airport,Armstrong,Canada,YYW,CYYW,50.29029846,-88.90969849,1058,-5,A,America/Toronto,YYW
+Mont Joli Airport,Mont Joli,Canada,YYY,CYYY,48.60860062,-68.20809937,172,-5,A,America/Toronto,YYY
+Lester B. Pearson International Airport,Toronto,Canada,YYZ,CYYZ,43.67720032,-79.63059998,569,-5,A,America/Toronto,YYZ
+Downsview Airport,Toronto,Canada,YZD,CYZD,43.74250031,-79.46559906,652,-5,A,America/Toronto,YZD
+Gore Bay Manitoulin Airport,Gore Bay,Canada,YZE,CYZE,45.88529968,-82.56780243,635,-5,A,America/Toronto,YZE
+Yellowknife Airport,Yellowknife,Canada,YZF,CYZF,62.46279907,-114.4400024,675,-7,A,America/Edmonton,YZF
+Slave Lake Airport,Slave Lake,Canada,YZH,CYZH,55.29309845,-114.7770004,1912,-7,A,America/Edmonton,YZH
+Sandspit Airport,Sandspit,Canada,YZP,CYZP,53.25429916,-131.8139954,21,-8,A,America/Vancouver,YZP
+Chris Hadfield Airport,Sarnia,Canada,YZR,CYZR,42.99940109,-82.30889893,594,-5,A,America/Toronto,YZR
+Port Hardy Airport,Port Hardy,Canada,YZT,CYZT,50.68059921,-127.3669968,71,-8,A,America/Vancouver,YZT
+Whitecourt Airport,Whitecourt,Canada,YZU,CYZU,54.14390182,-115.7870026,2567,-7,A,America/Edmonton,YZU
+Sept-Îles Airport,Sept-iles,Canada,YZV,CYZV,50.22330093,-66.26560211,180,-5,A,America/Toronto,YZV
+Teslin Airport,Teslin,Canada,YZW,CYZW,60.17279816,-132.7429962,2313,-8,A,America/Vancouver,YZW
+CFB Greenwood,Greenwood,Canada,YZX,CYZX,44.9844017,-64.91690063,92,-4,A,America/Halifax,YZX
+Faro Airport,Faro,Canada,ZFA,CZFA,62.20750046,-133.3760071,2351,-8,A,America/Vancouver,ZFA
+Fort Mcpherson Airport,Fort Mcpherson,Canada,ZFM,CZFM,67.40750122,-134.8609924,116,-7,A,America/Edmonton,ZFM
+Ekati Airport,Ekati,Canada,YOA,CYOA,64.69889832,-110.6149979,1536,-7,A,America/Edmonton,YOA
+Victoria Harbour Seaplane Base,Victoria,Canada,YWH,CYWH,48.42498589,-123.3888674,0,-8,A,America/Vancouver,YWH
+Coal Harbour Seaplane Base,Vancouver,Canada,\N,CAQ3,50.59999847,-127.5830002,0,-8,A,America/Vancouver,\N
+Aklavik/Freddie Carmichael Airport,Aklavik,Canada,LAK,CYKD,68.223297,-135.00599,23,-7,A,America/Edmonton,LAK
+Déline Airport,Deline,Canada,YWJ,CYWJ,65.21109772,-123.435997,703,-7,A,America/Edmonton,YWJ
+Tulita Airport,Tulita,Canada,ZFN,CZFN,64.909697,-125.572998,332,-7,A,America/Edmonton,ZFN
+Fort Good Hope Airport,Fort Good Hope,Canada,YGH,CYGH,66.24079895,-128.651001,268,-7,A,America/Edmonton,YGH
+Paulatuk (Nora Aliqatchialuk Ruben) Airport,Paulatuk,Canada,YPC,CYPC,69.36083812,-124.07547,15,-7,A,America/Edmonton,YPC
+Whistler/Green Lake Water Aerodrome,Whistler,Canada,YWS,CAE5,50.14360046,-122.9489975,2100,-8,A,America/Vancouver,YWS
+Anahim Lake Airport,Anahim Lake,Canada,YAA,CAJ4,52.45249939,-125.3030014,3635,-8,A,America/Vancouver,YAA
+Williams Harbour Airport,Williams Harbour,Canada,YWM,CCA6,52.56689835,-55.78469849,70,-3.5,A,America/St_Johns,YWM
+St. Lewis (Fox Harbour) Airport,St. Lewis,Canada,YFX,CCK4,52.37279892,-55.6739006,74,-3.5,A,America/St_Johns,YFX
+Port Hope Simpson Airport,Port Hope Simpson,Canada,YHA,CCP4,52.52809906,-56.28609848,347,-3.5,A,America/St_Johns,YHA
+Rigolet Airport,Rigolet,Canada,YRG,CCZ2,54.17969894,-58.45750046,180,-4,A,America/Halifax,YRG
+Colville Lake Airport,Colville Lake,Canada,YCK,CEB3,67.0392,-126.08,850,-7,A,America/Edmonton,YCK
+Whatì Airport,Whatì,Canada,YLE,CEM3,63.13169861,-117.2460022,882,-7,A,America/Edmonton,YLE
+Summer Beaver Airport,Summer Beaver,Canada,SUR,CJV7,52.70859909,-88.54190063,832,-5,A,America/Toronto,SUR
+Wapekeka Airport,Angling Lake,Canada,YAX,CKB6,53.8492012,-89.57939911,712,-6,A,America/Winnipeg,YAX
+Wunnumin Lake Airport,Wunnumin Lake,Canada,WNN,CKL3,52.89390182,-89.28919983,819,-5,A,America/Toronto,WNN
+North Spirit Lake Airport,North Spirit Lake,Canada,YNO,CKQ3,52.49000168,-92.97109985,1082,-6,A,America/Winnipeg,YNO
+Bearskin Lake Airport,Bearskin Lake,Canada,XBE,CNE3,53.96559906,-91.02719879,800,-6,A,America/Winnipeg,XBE
+Kingfisher Lake Airport,Kingfisher Lake,Canada,KIF,CNM5,53.01250076,-89.8553009,866,-5,A,America/Toronto,KIF
+Ogoki Post Airport,Ogoki Post,Canada,YOG,CNT3,51.65859985,-85.90170288,594,-5,A,America/Toronto,YOG
+Poplar Hill Airport,Poplar Hill,Canada,YHP,CPV7,52.1133,-94.2556,1095,-6,A,America/Winnipeg,YHP
+Chisasibi Airport,Chisasibi,Canada,YKU,CSU2,53.80559921,-78.91690063,43,-5,A,America/Toronto,YKU
+Tête-à-la-Baleine Airport,Tête-à-la-Baleine,Canada,ZTB,CTB6,50.67440033,-59.38359833,107,-4,A,America/Blanc-Sablon,ZTB
+La Tabatière Airport,La Tabatière,Canada,ZLT,CTU5,50.8307991,-58.9756012,102,-4,A,America/Blanc-Sablon,ZLT
+Cat Lake Airport,Cat Lake,Canada,YAC,CYAC,51.72719955,-91.82440186,1344,-6,A,America/Winnipeg,YAC
+Fort Frances Municipal Airport,Fort Frances,Canada,YAG,CYAG,48.65420151,-93.43969727,1125,-6,A,America/Winnipeg,YAG
+Kasabonika Airport,Kasabonika,Canada,XKS,CYAQ,53.52470016,-88.64279938,672,-5,A,America/Toronto,XKS
+Kangirsuk Airport,Kangirsuk,Canada,YKG,CYAS,60.02719879,-69.99919891,403,-5,A,America/Toronto,YKG
+Attawapiskat Airport,Attawapiskat,Canada,YAT,CYAT,52.92750168,-82.43190002,31,-5,A,America/Toronto,YAT
+Lac Du Bonnet Airport,Lac Du Bonnet,Canada,\N,CYAX,50.29439926,-96.01000214,850,-6,A,America/Winnipeg,\N
+Uranium City Airport,Uranium City,Canada,YBE,CYBE,59.56140137,-108.4810028,1044,-6,N,America/Regina,YBE
+Lourdes de Blanc Sablon Airport,Lourdes-De-Blanc-Sablon,Canada,YBX,CYBX,51.4435997,-57.18529892,121,-4,A,America/Blanc-Sablon,YBX
+Cartwright Airport,Cartwright,Canada,YRF,CYCA,53.68280029,-57.04190063,40,-4,A,America/Halifax,YRF
+Chesterfield Inlet Airport,Chesterfield Inlet,Canada,YCS,CYCS,63.34690094,-90.73110199,32,-6,A,America/Winnipeg,YCS
+Nain Airport,Nain,Canada,YDP,CYDP,56.54919815,-61.68030167,22,-4,A,America/Halifax,YDP
+Fort Severn Airport,Fort Severn,Canada,YER,CYER,56.01890182,-87.67610168,48,-5,A,America/Toronto,YER
+Fort Albany Airport,Fort Albany,Canada,YFA,CYFA,52.20140076,-81.69689941,48,-5,A,America/Toronto,YFA
+Fort Hope Airport,Fort Hope,Canada,YFH,CYFH,51.56190109,-87.90779877,899,-5,A,America/Toronto,YFH
+Makkovik Airport,Makkovik,Canada,YMN,CYFT,55.07690048,-59.18640137,234,-4,A,America/Halifax,YMN
+Texada Gillies Bay Airport,Texada,Canada,YGB,CYGB,49.69419861,-124.5179977,326,-8,A,America/Vancouver,YGB
+Gods Lake Narrows Airport,Gods Lake Narrows,Canada,YGO,CYGO,54.55889893,-94.49140167,617,-6,A,America/Winnipeg,YGO
+Igloolik Airport,Igloolik,Canada,YGT,CYGT,69.36470032,-81.81610107,174,-5,A,America/Toronto,YGT
+Kuujjuarapik Airport,Kuujjuarapik,Canada,YGW,CYGW,55.2818985,-77.76529694,34,-5,A,America/Toronto,YGW
+Gillam Airport,Gillam,Canada,YGX,CYGX,56.35749817,-94.71060181,476,-6,A,America/Winnipeg,YGX
+Grise Fiord Airport,Grise Fiord,Canada,YGZ,CYGZ,76.42610168,-82.90920258,146,-5,A,America/Toronto,YGZ
+Quaqtaq Airport,Quaqtaq,Canada,YQC,CYHA,61.04639816,-69.61779785,103,-5,A,America/Toronto,YQC
+Vancouver Harbour Water Aerodrome,Vancouver,Canada,CXH,CYHC,49.29439926,-123.1110001,0,-8,A,America/Vancouver,CXH
+Nemiscau Airport,Nemiscau,Canada,YNS,CYHH,51.69110107,-76.13559723,802,-5,A,America/Toronto,YNS
+Hopedale Airport,Hopedale,Canada,YHO,CYHO,55.44829941,-60.22859955,39,-4,A,America/Halifax,YHO
+Chevery Airport,Chevery,Canada,YHR,CYHR,50.46889877,-59.63669968,39,-4,A,America/Blanc-Sablon,YHR
+Ivujivik Airport,Ivujivik,Canada,YIK,CYIK,62.41730118,-77.9253006,126,-5,A,America/Toronto,YIK
+Island Lake Airport,Island Lake,Canada,YIV,CYIV,53.85720062,-94.6536026,770,-6,A,America/Winnipeg,YIV
+Akulivik Airport,Akulivik,Canada,AKV,CYKO,60.8185997,-78.14859772,75,-5,A,America/Toronto,AKV
+Waskaganish Airport,Waskaganish,Canada,YKQ,CYKQ,51.47330093,-78.75830078,80,-5,A,America/Toronto,YKQ
+Aupaluk Airport,Aupaluk,Canada,YPJ,CYLA,59.29669952,-69.59970093,119,-5,A,America/Toronto,YPJ
+Kimmirut Airport,Kimmirut,Canada,YLC,CYLC,62.84999847,-69.88330078,175,-5,A,America/Toronto,YLC
+Lansdowne House Airport,Lansdowne House,Canada,YLH,CYLH,52.1955986,-87.93419647,834,-5,A,America/Toronto,YLH
+St Georges Airport,Lutselk'e,Canada,\N,CYSG,46.096401,-70.714699,893,-5,A,America/Toronto,\N
+Kangiqsualujjuaq (Georges River) Airport,Kangiqsualujjuaq,Canada,XGR,CYLU,58.71139908,-65.99279785,215,-5,A,America/Toronto,XGR
+Mary's Harbour Airport,Mary's Harbour,Canada,YMH,CYMH,52.30279922,-55.84719849,38,-3.5,A,America/St_Johns,YMH
+Chapais Airport,Chibougamau,Canada,YMT,CYMT,49.77190018,-74.52809906,1270,-5,A,America/Toronto,YMT
+Umiujaq Airport,Umiujaq,Canada,YUD,CYMU,56.53609848,-76.51830292,250,-5,A,America/Toronto,YUD
+Wemindji Airport,Wemindji,Canada,YNC,CYNC,53.01060104,-78.83110046,66,-5,A,America/Toronto,YNC
+Norway House Airport,Norway House,Canada,YNE,CYNE,53.95830154,-97.84420013,734,-6,A,America/Winnipeg,YNE
+Points North Landing Airport,Points North Landing,Canada,YNL,CYNL,58.27669907,-104.0820007,1605,-6,N,America/Regina,YNL
+Oxford House Airport,Oxford House,Canada,YOH,CYOH,54.93330002,-95.27890015,663,-6,A,America/Winnipeg,YOH
+Inukjuak Airport,Inukjuak,Canada,YPH,CYPH,58.47190094,-78.07689667,83,-5,A,America/Toronto,YPH
+Pikangikum Airport,Pikangikum,Canada,YPM,CYPM,51.81969833,-93.97329712,1114,-6,A,America/Winnipeg,YPM
+Peawanuck Airport,Peawanuck,Canada,YPO,CYPO,54.98809814,-85.44329834,173,-5,A,America/Toronto,YPO
+Powell River Airport,Powell River,Canada,YPW,CYPW,49.83420181,-124.5,425,-8,A,America/Vancouver,YPW
+The Pas Airport,The Pas,Canada,YQD,CYQD,53.97140121,-101.0910034,887,-6,A,America/Winnipeg,YQD
+Nakina Airport,Nakina,Canada,YQN,CYQN,50.18280029,-86.6964035,1057,-5,A,America/Toronto,YQN
+Rae Lakes Airport,Gamètì,Canada,YRA,CYRA,64.1160965,-117.3099976,723,-7,A,America/Edmonton,YRA
+Red Lake Airport,Red Lake,Canada,YRL,CYRL,51.06689835,-93.79309845,1265,-6,A,America/Winnipeg,YRL
+Stony Rapids Airport,Stony Rapids,Canada,YSF,CYSF,59.25030136,-105.8410034,805,-6,N,America/Regina,YSF
+Sanikiluaq Airport,Sanikiluaq,Canada,YSK,CYSK,56.53779984,-79.24669647,104,-5,A,\N,YSK
+St. Theresa Point Airport,St. Theresa Point,Canada,YST,CYST,53.84560013,-94.85189819,773,-6,A,America/Winnipeg,YST
+Big Trout Lake Airport,Big Trout Lake,Canada,YTL,CYTL,53.81779861,-89.89689636,729,-6,A,America/Winnipeg,YTL
+Deer Lake Airport,Deer Lake,Canada,YVZ,CYVZ,52.65579987,-94.06140137,1092,-6,A,America/Winnipeg,YVZ
+Webequie Airport,Webequie,Canada,YWP,CYWP,52.9593934,-87.37486839,685,-5,A,America/Toronto,YWP
+Whale Cove Airport,Whale Cove,Canada,YXN,CYXN,62.24000168,-92.59809875,40,-6,A,America/Winnipeg,YXN
+Salluit Airport,Salluit,Canada,YZG,CYZG,62.1794014,-75.66719818,743,-5,A,America/Toronto,YZG
+York Landing Airport,York Landing,Canada,ZAC,CZAC,56.08940125,-96.08920288,621,-6,A,America/Winnipeg,ZAC
+Ilford Airport,Ilford,Canada,ILF,CZBD,56.06140137,-95.61389923,642,-6,A,America/Winnipeg,ILF
+Bathurst Airport,Bathurst,Canada,ZBF,CZBF,47.62969971,-65.73889923,193,-4,A,America/Halifax,ZBF
+Eastmain River Airport,Eastmain River,Canada,ZEM,CZEM,52.22639847,-78.52249908,24,-5,A,America/Toronto,ZEM
+Fond-Du-Lac Airport,Fond-Du-Lac,Canada,ZFD,CZFD,59.33440018,-107.1819992,814,-6,N,America/Regina,ZFD
+Gods River Airport,Gods River,Canada,ZGI,CZGI,54.83969879,-94.07859802,627,-6,A,America/Winnipeg,ZGI
+Swan River Airport,Swan River,Canada,ZJN,CZJN,52.12060165,-101.2360001,1100,-6,A,America/Winnipeg,ZJN
+Kashechewan Airport,Kashechewan,Canada,ZKE,CZKE,52.28250122,-81.67780304,35,-5,A,America/Toronto,ZKE
+Muskrat Dam Airport,Muskrat Dam,Canada,MSA,CZMD,53.44139862,-91.76280212,911,-6,A,America/Winnipeg,MSA
+Masset Airport,Masset,Canada,ZMT,CZMT,54.02750015,-132.125,25,-8,A,America/Vancouver,ZMT
+Sachigo Lake Airport,Sachigo Lake,Canada,ZPB,CZPB,53.89110184,-92.1964035,876,-6,A,America/Winnipeg,ZPB
+Round Lake (Weagamow Lake) Airport,Round Lake,Canada,ZRJ,CZRJ,52.9435997,-91.31279755,974,-6,A,America/Winnipeg,ZRJ
+Sandy Lake Airport,Sandy Lake,Canada,ZSJ,CZSJ,53.06420135,-93.3443985,951,-6,A,America/Winnipeg,ZSJ
+Shamattawa Airport,Shamattawa,Canada,ZTM,CZTM,55.86560059,-92.08139801,289,-6,A,America/Winnipeg,ZTM
+Churchill Falls Airport,Churchill Falls,Canada,ZUM,CZUM,53.56190109,-64.10639954,1442,-4,A,America/Halifax,ZUM
+Wollaston Lake Airport,Wollaston Lake,Canada,ZWL,CZWL,58.10689926,-103.1719971,1360,-6,N,America/Regina,ZWL
+Puvirnituq Airport,Puvirnituq,Canada,YPX,CYPX,60.05059814,-77.28690338,74,-5,A,America/Toronto,YPX
+Tasiujaq Airport,Tasiujaq,Canada,YTQ,CYTQ,58.6678009,-69.95580292,122,-5,A,America/Toronto,YTQ
+Bella Coola Airport,Bella Coola,Canada,QBC,CYBD,52.387501,-126.596001,117,-8,A,America/Vancouver,QBC
+Bonaventure Airport,Bonaventure,Canada,YVB,CYVB,48.07109833,-65.46029663,123,-5,A,America/Toronto,YVB
+St Augustin Airport,St-Augustin,Canada,YIF,CYIF,51.21170044,-58.65829849,20,-4,A,America/Blanc-Sablon,YIF
+Prince Rupert/Seal Cove Seaplane Base,Prince Rupert,Canada,ZSW,CZSW,54.33330154,-130.2830048,0,-8,A,America/Vancouver,ZSW
+Berens River Airport,Berens River,Canada,YBV,CYBV,52.358898,-97.018303,728,-6,A,America/Winnipeg,YBV
+La Macaza / Mont-Tremblant International Inc Airport,Mont-Tremblant,Canada,YTM,CYFJ,46.40940094,-74.77999878,827,-5,A,America/Toronto,YTM
+Natuashish Airport,Natuashish,Canada,YNP,CNH2,55.913898,-61.184399,30,-4,A,America/Halifax,YNP
+Postville Airport,Postville,Canada,YSO,CCD4,54.9105,-59.78507,193,-4,A,America/Halifax,YSO
+Kangiqsujuaq (Wakeham Bay) Airport,Kangiqsujuaq,Canada,YWB,CYKG,61.58860016,-71.92939758,501,-5,A,America/Toronto,YWB
+Alma Airport,Alma,Canada,YTF,CYTF,48.50889969,-71.64189911,445,-5,A,America/Toronto,YTF
+Havre St Pierre Airport,Havre-Saint-Pierre,Canada,YGV,CYGV,50.2818985,-63.6114006,124,-5,A,America/Toronto,YGV
+Rimouski Airport,Rimouski,Canada,YXK,CYXK,48.47809982,-68.49690247,82,-5,A,America/Toronto,YXK
+Tadoule Lake Airport,Tadoule Lake,Canada,XTL,CYBQ,58.7061,-98.512199,923,-6,A,America/Winnipeg,XTL
+Lac Brochet Airport,Lac Brochet,Canada,XLB,CZWH,58.61750031,-101.4690018,1211,-6,A,America/Winnipeg,XLB
+South Indian Lake Airport,South Indian Lake,Canada,XSI,CZSN,56.7928009,-98.90720367,951,-6,A,America/Winnipeg,XSI
+Brochet Airport,Brochet,Canada,YBT,CYBT,57.8894,-101.679001,1136,-6,A,America/Winnipeg,YBT
+Little Grand Rapids Airport,Little Grand Rapids,Canada,ZGR,CZGR,52.04560089,-95.46579742,1005,-6,A,America/Winnipeg,ZGR
+Cross Lake (Charlie Sinclair Memorial) Airport,Cross Lake,Canada,YCR,CYCR,54.61059952,-97.76080322,709,-6,A,America/Winnipeg,YCR
+Red Sucker Lake Airport,Red Sucker Lake,Canada,YRS,CYRS,54.16719818,-93.55719757,729,-6,A,America/Winnipeg,YRS
+Rainbow Lake Airport,Rainbow Lake,Canada,YOP,CYOP,58.49140167,-119.4079971,1759,-7,A,America/Edmonton,YOP
+Bonnyville Airport,Bonnyville,Canada,YBY,CYBF,54.304199,-110.744003,1836,-7,A,America/Edmonton,YBY
+Nanaimo Harbour Water Airport,Nanaimo,Canada,ZNA,CAC8,49.18330002,-123.9499969,0,-8,A,America/Vancouver,ZNA
+Ganges Seaplane Base,Ganges,Canada,YGG,CAX6,48.8545,-123.4969,0,-8,A,America/Vancouver,YGG
+Fort St James Airport,Fort St. James,Canada,\N,CYJM,54.39720154,-124.2630005,2364,-8,A,America/Vancouver,\N
+Boundary Bay Airport,Boundary Bay,Canada,YDT,CZBB,49.0742,-123.012001,6,-8,A,America/Vancouver,YDT
+Langley Airport,Langley Township,Canada,YLY,CYNJ,49.10079956,-122.6309967,34,-8,A,America/Vancouver,YLY
+Denny Island Airport,Bella Bella,Canada,\N,CYJQ,52.137937,-128.059748,162,-8,A,America/Vancouver,\N
+Wekweètì Airport,Wekweeti,Canada,YFJ,CFJ2,64.190804,-114.077002,1208,-7,A,America/Edmonton,YFJ
+Yarmouth Airport,Yarmouth,Canada,YQI,CYQI,43.82690048,-66.08809662,141,-4,A,America/Halifax,YQI
+Burlington Executive,Burlington,Canada,\N,CZBA,43.44145315,-79.85010266,602,-5,A,America/Toronto,\N
+Waterville / Kings County Municipal Airport,Waterville,Canada,\N,CCW3,45.05189896,-64.65170288,119,-4,A,America/Halifax,\N
+Brampton Airport,Brampton,Canada,\N,CNC3,43.76029968,-79.875,935,-5,A,America/Toronto,\N
+Toronto/Oshawa Executive Airport,Oshawa,Canada,YOO,CYOO,43.922798,-78.894997,460,-5,A,America/Toronto,YOO
+Mackenzie Airport,Mackenzie British Columbia,Canada,\N,CYZY,55.304402,-123.132004,2264,-8,A,America/Vancouver,\N
+Calgary / Springbank Airport,Calgary,Canada,\N,CYBW,51.10309982,-114.3740005,3940,-7,A,America/Edmonton,\N
+Golden Airport,Golden,Canada,\N,CYGE,51.299196,-116.982002,2575,-7,A,America/Edmonton,\N
+Revelstoke Airport,Revelstoke,Canada,YRV,CYRV,50.96670151,-118.1829987,1459,-8,A,America/Vancouver,YRV
+Pembroke Airport,Pembroke,Canada,YTA,CYTA,45.86439896,-77.25170135,529,-5,A,America/Toronto,YTA
+Suffield Heliport,Suffield,Canada,YSD,CYSD,50.26670074,-111.1829987,2525,-7,A,America/Edmonton,YSD
+Cornwall Regional Airport,Cornwall,Canada,YCC,CYCC,45.09280014,-74.56330109,175,-5,A,America/Toronto,YCC
+La Romaine Airport,La Romaine,Canada,ZGS,CTT5,50.259701,-60.679401,90,-4,A,America/Blanc-Sablon,ZGS
+Kegaska Airport,Kegaska,Canada,ZKG,CTK6,50.19580078,-61.26580048,32,-4,A,America/Blanc-Sablon,ZKG
+Black Tickle Airport,Black Tickle,Canada,YBI,CCE4,53.4693985,-55.78499985,57,-4,A,America/Halifax,YBI
+Trail Airport,Trail,Canada,YZZ,CAD4,49.05559921,-117.6090012,1427,-8,A,America/Vancouver,YZZ
+Victoria Airport,Patricia Bay,Canada,\N,CAP5,48.65389205,-123.4504509,0,-8,A,America/Vancouver,\N
+Old Arctic Bay Airport,Arctic Bay,Canada,YAB,CJX7,73.00589225,-85.0325489,100,-6,A,America/Winnipeg,YAB
+Keewaywin Airport,Keewaywin,Canada,KEW,CPV8,52.99110031,-92.83640289,988,-6,A,America/Winnipeg,KEW
+Marathon Airport,Marathon,Canada,YSP,CYSP,48.75529861,-86.3443985,1035,-5,A,America/Toronto,YSP
+Hearst René Fontaine Municipal Airport,Hearst,Canada,YHF,CYHF,49.71419907,-83.68609619,827,-5,A,America/Toronto,YHF
+Hornepayne Municipal Airport,Hornepayne,Canada,YHN,CYHN,49.19309998,-84.7589035,1099,-5,A,America/Toronto,YHN
+Kirkland Lake Airport,Kirkland Lake,Canada,YKX,CYKX,48.21030045,-79.98139954,1157,-5,A,America/Toronto,YKX
+Manitouwadge Airport,Manitouwadge,Canada,YMG,CYMG,49.08390045,-85.86060333,1198,-5,A,America/Toronto,YMG
+Wawa Airport,Wawa,Canada,YXZ,CYXZ,47.96670151,-84.78669739,942,-5,A,America/Toronto,YXZ
+Manitoulin East Municipal Airport,Manitowaning,Canada,YEM,CYEM,45.84280014,-81.85810089,869,-5,A,America/Toronto,YEM
+Slate Falls Airport,Slate Falls,Canada,\N,CKD9,51.13000107,-91.66560364,1355,-6,A,America/Winnipeg,\N
+Collingwood Airport,Collingwood,Canada,\N,CNY3,44.44919968,-80.15830231,730,-5,A,America/Toronto,\N
+Brantford Municipal Airport,Brantford,Canada,\N,CYFD,43.13140106,-80.34249878,815,-5,A,America/Toronto,\N
+One Hundred Mile House Airport,One Hundred Mile House,Canada,\N,CAV3,51.64250183,-121.3069992,3055,-8,A,America/Vancouver,\N
+South Cariboo Region / 108 Mile Airport,108 Mile Ranch,Canada,ZMH,CZML,51.73609924,-121.3330002,3126,-8,A,America/Vancouver,ZMH
+Gimli Industrial Park Airport,Gimli,Canada,YGM,CYGM,50.62810135,-97.04329681,753,-6,A,America/Winnipeg,YGM
+Matheson Island Airport,Matheson Island,Canada,\N,CJT2,51.73220062,-96.93440247,725,-6,A,America/Winnipeg,\N
+Bob Quinn Lake Airport,Bob Quinn Lake,Canada,YBO,CBW4,56.96670151,-130.25,2000,-8,U,America/Vancouver,YBO
+Trois-Rivières Airport,Trois Rivieres,Canada,YRQ,CYRQ,46.35279846,-72.67939758,199,-5,A,America/Toronto,YRQ
+Bromont (Roland Desourdy) Airport,Bromont,Canada,ZBM,CZBM,45.29079819,-72.74140167,375,-5,A,America/Toronto,ZBM
+Cochrane Airport,Cochrane,Canada,YCN,CYCN,49.10559845,-81.01360321,861,-5,A,America/Toronto,YCN
+Barrie-Orillia (Lake Simcoe Regional Airport),Barrie-Orillia,Canada,YLK,CYLS,44.48529816,-79.55560303,972,-5,A,America/Toronto,YLK
+Huronia Airport,Midland,Canada,\N,CYEE,44.68330002,-79.92829895,770,-5,A,America/Toronto,\N
+Markham Airport,Markham,Canada,\N,CNU8,43.93579865,-79.2621994,807,-5,A,America/Toronto,\N
+Stanhope Municipal Airport,Haliburton,Canada,\N,CND4,45.11083333,-78.64,1066,-5,A,America/Toronto,\N
+Kawartha Lakes (Lindsay) Airport,Lindsay,Canada,\N,CNF4,44.3647,-78.783897,882,-5,A,America/Toronto,\N
+Niagara District Airport,Saint Catherines,Canada,YCM,CYSN,43.19169998,-79.17169952,321,-5,A,America/Toronto,YCM
+Edenvale Aerodrome,Edenvale,Canada,\N,CNV8,44.441101,-79.962799,718,-5,A,America/Toronto,\N
+Orillia Airport,Orillia,Canada,\N,CNJ4,44.67765578,-79.3102169,725,-5,A,America/Toronto,\N
+Holland Landing Airpark,Holland Landing,Canada,\N,CLA4,44.08940125,-79.49500275,855,-5,A,America/Toronto,\N
+Parry Sound Area Municipal Airport,Parry Sound,Canada,YPD,CNK4,45.2575,-79.829697,832,-5,A,America/Toronto,YPD
+Hanover / Saugeen Municipal Airport,Hanover,Canada,\N,CYHS,44.158298,-81.062798,939,-5,A,America/Toronto,\N
+Bedwell Harbour Seaplane Base,Bedwell Harbour,Canada,YBW,CAB3,48.75,-123.2330017,0,-8,A,America/Vancouver,YBW
+Elliot Lake Municipal Airport,ELLIOT LAKE,Canada,YEL,CYEL,46.35139847,-82.56140137,1087,-5,A,America/Toronto,YEL
+Gratiot Community Airport,Kamloops,Canada,AMN,KAMN,43.32210159,-84.68800354,754,-7,A,\N,AMN
+Dunnville Airport,Dunnville,Canada,DU9,CDU9,42.87220001,-79.59580231,600,-5,A,\N,DU9
+Fort Mackay / Horizon Airport,Wood Buffalo,Canada,HZP,CYNR,57.38169861,-111.7009964,916,-7,A,\N,HZP
+Canmore Municipal Heliport,Canmore,Canada,\N,CEW9,51.07780075,-115.3379974,4296,-7,A,\N,\N
+Banff Airport,Banff,Canada,YBA,CYBA,51.20734047,-115.5418611,4583,-7,A,\N,YBA
+Drumheller Municipal Airport,Drumheller,Canada,\N,CEG4,51.49639893,-112.7490005,2597,-7,A,\N,\N
+Hinton/Jasper-Hinton Airport,Hinton,Canada,YJP,CEC4,53.31919861,-117.7529984,4006,-7,A,\N,YJP
+Kenora Seaplane Base,Kenora,Canada,\N,CJM9,49.767424,-94.49274,1060,-6,A,\N,\N
+Opapimiskan Lake Airport,Musselwhite Mine,Canada,YBS,CKM8,52.6067009,-90.37689972,1023,-5,A,\N,YBS
+Squamish Airport,Squamish,Canada,YSE,CYSE,49.78170013,-123.1620026,171,-8,A,\N,YSE
+La Grande-4 Airport,La Grande-4,Canada,YAH,CYAH,53.75469971,-73.6753006,1005,\N,\N,\N,YAH
+Alert Bay Airport,Alert Bay,Canada,YAL,CYAL,50.5821991,-126.9160004,240,\N,\N,\N,YAL
+Liverpool South Shore Regional Airport,Liverpool,Canada,\N,CYAU,44.2303009,-64.85610199,321,\N,\N,\N,\N
+Nipawin Airport,Nipawin,Canada,\N,CYBU,53.33250046,-104.0080032,1220,\N,\N,\N,\N
+Centralia / James T. Field Memorial Aerodrome,Centralia,Canada,YCE,CYCE,43.285599,-81.508301,824,\N,\N,\N,YCE
+Blue River Airport,Blue River,Canada,\N,CYCP,52.11669922,-119.2829971,2240,\N,\N,\N,\N
+Chetwynd Airport,Chetwynd,Canada,YCQ,CYCQ,55.68719864,-121.6269989,2000,\N,\N,\N,YCQ
+Ross River Airport,Ross River,Canada,XRR,CYDM,61.97060013,-132.4230042,2314,\N,\N,\N,XRR
+Dolbeau St Felicien Airport,Dolbeau-St-Félicien,Canada,YDO,CYDO,48.7784996,-72.375,372,\N,\N,\N,YDO
+Amos/Magny Airport,Amos,Canada,YEY,CYEY,48.563903,-78.249702,1068,\N,\N,\N,YEY
+Goderich Airport,Goderich,Canada,\N,CYGD,43.76689911,-81.71060181,712,\N,\N,\N,\N
+Hope Airport,Hope,Canada,YHE,CYHE,49.36830139,-121.4980011,128,\N,\N,\N,YHE
+Haines Junction Airport,Haines Junction,Canada,YHT,CYHT,60.78919983,-137.5460052,2150,\N,\N,\N,YHT
+Digby / Annapolis Regional Airport,Digby,Canada,YDG,CYID,44.54584504,-65.78542471,499,\N,\N,\N,YDG
+Fort Liard Airport,Fort Liard,Canada,YJF,CYJF,60.2358017,-123.4690018,708,\N,\N,\N,YJF
+Key Lake Airport,Key Lake,Canada,YKJ,CYKJ,57.2560997,-105.6179962,1679,\N,\N,\N,YKJ
+Leaf Rapids Airport,Leaf Rapids,Canada,YLR,CYLR,56.51330185,-99.98529816,959,\N,\N,\N,YLR
+Matane Airport,Matane,Canada,YME,CYME,48.85689926,-67.45330048,102,\N,\N,\N,YME
+Charlevoix Airport,Charlevoix,Canada,YML,CYML,47.59749985,-70.22389984,977,\N,\N,\N,YML
+Nejanilini Lake Airport,Nejanilini Lake,Canada,\N,CYNN,59.48749924,-97.78029633,1000,\N,\N,\N,\N
+Owen Sound / Billy Bishop Regional Airport,Owen Sound,Canada,YOS,CYOS,44.59030151,-80.83750153,1007,\N,\N,\N,YOS
+Port Hawkesbury Airport,Port Hawkesbury,Canada,YPS,CYPD,45.65670013,-61.36809921,377,\N,\N,\N,YPS
+St Thomas Municipal Airport,St Thomas,Canada,YQS,CYQS,42.77000046,-81.1108017,778,\N,\N,\N,YQS
+Ottawa / Rockcliffe Airport,Ottawa,Canada,YRO,CYRO,45.46030045,-75.64610291,188,\N,\N,\N,YRO
+Ottawa / Carp Airport,Ottawa,Canada,\N,CYRP,45.31919861,-76.02220154,382,\N,\N,\N,\N
+Smiths Falls-Montague (Russ Beach) Airport,Smiths Falls,Canada,YSH,CYSH,44.94580078,-75.94059753,416,\N,\N,\N,YSH
+St Leonard Airport,St Leonard,Canada,YSL,CYSL,47.15750122,-67.83470154,793,\N,\N,\N,YSL
+Virden/R.J. (Bob) Andrew Field Regional Aerodrome,Virden,Canada,\N,CYVD,49.87829971,-100.9179993,1454,\N,\N,\N,\N
+Vernon Airport,Vernon,Canada,YVE,CYVK,50.24810028,-119.3310013,1140,\N,\N,\N,YVE
+Beaver Creek Airport,Beaver Creek,Canada,YXQ,CYXQ,62.41030121,-140.8670044,2131,\N,\N,\N,YXQ
+Shuswap Regional Airport,Salmon Arm,Canada,YSN,CZAM,50.682802,-119.228996,1751,\N,\N,\N,YSN
+Kelsey Airport,Kelsey,Canada,KES,CZEE,56.03749847,-96.50969696,600,\N,\N,\N,KES
+Pukatawagan Airport,Pukatawagan,Canada,XPK,CZFG,55.74919891,-101.2659988,958,\N,\N,\N,XPK
+Grand Forks Airport,Grand Forks,Canada,ZGF,CZGF,49.0155983,-118.4309998,1720,\N,\N,\N,ZGF
+Jenpeg Airport,Jenpeg,Canada,ZJG,CZJG,54.51890182,-98.0460968,729,\N,\N,\N,ZJG
+Thicket Portage Airport,Thicket Portage,Canada,YTD,CZLQ,55.31890106,-97.70780182,678,\N,\N,\N,YTD
+Pikwitonei Airport,Pikwitonei,Canada,PIW,CZMN,55.58890152,-97.16419983,630,\N,\N,\N,PIW
+Poplar River Airport,Poplar River,Canada,XPP,CZNG,52.99652588,-97.27419376,728,\N,\N,\N,XPP
+Pincher Creek Airport,Pincher Creek,Canada,WPC,CZPC,49.52059937,-113.9970016,3903,\N,\N,\N,WPC
+Stewart Airport,Stewart,Canada,ZST,CZST,55.93541045,-129.9824345,24,\N,\N,\N,ZST
+Ignace Municipal Airport,Ignace,Canada,ZUC,CZUC,49.42969894,-91.71779633,1435,\N,\N,\N,ZUC
+Vancouver International Seaplane Base,Vancouver,Canada,\N,CAM9,49.177047,-123.168154,0,-8,A,\N,\N
+Harbour (Public) Heliport,Vancouver,Canada,\N,CBC7,49.28689211,-123.1061123,2,-8,A,\N,\N
+Victoria Harbour (Camel Point) Heliport,Victoria,Canada,\N,CBF7,48.41809845,-123.3880005,15,-8,A,\N,\N
+Port Hardy Seaplane Base,Port Hardy,Canada,\N,CAW5,50.71670151,-127.4830017,0,-8,A,\N,\N
+Clarenville Airport,Clarenville,Canada,\N,CCZ3,48.27470016,-53.9239006,199,-3.5,A,\N,\N
+Ospika Airport,Williston Lake,Canada,\N,CBA9,56.27500153,-124.052002,2300,-8,A,\N,\N
+Charlottetown Airport,Charlottetown,Canada,\N,CCH4,52.76499939,-56.11560059,209,-3.5,A,\N,\N
+Doris Lake,Doris Lake,Canada,JOJ,CDL7,68.12527466,-106.5852814,50,-7,A,\N,JOJ
+Stratford Municipal Airport,Stratford,Canada,\N,CYSA,43.41559982,-80.93440247,1215,-5,A,\N,\N
+Edmundston Airport,Edmundston,Canada,\N,CYES,47.49060059,-68.48190308,490,-4,A,\N,\N
+Lutselk'e Airport,Lutselk'e,Canada,YSG,CYLK,62.418303,-110.681998,596,\N,\N,\N,YSG
+Whitehorse Seaplane Base,Whitehorse,Canada,\N,CEZ5,60.69110107,-135.0370026,2138,-8,A,\N,\N
+Pelee Island Airport,Pelee,Canada,\N,CYPT,41.78039932,-82.6780014,572,-5,A,\N,\N

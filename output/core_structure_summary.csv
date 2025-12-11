@@ -1,0 +1,2 @@
+total_nodes,total_edges,num_weak_components,gwcc_nodes,gwcc_edges,density_directed,reciprocity,avg_shortest_path_gwcc_undirected
+381,828,177,204,826,0.005719021964359718,0.9492753623188406,4.117405582922824

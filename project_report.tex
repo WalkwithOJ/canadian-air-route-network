@@ -1,0 +1,286 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage{float}  % add near other \usepackage lines
+
+
+\title{Canadian Air Route Network as a Complex Network}
+\author{Oseimobor Abumere Joshua \\ Student ID: 202492785 \\ COMP 6917: Complex Networks}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\section{Step 1: Identified a Data Set of Interest}
+
+The goal of this project was to follow the standard six--step workflow for research in complex networks:
+\begin{enumerate}
+    \item Identify a data set of interest.
+    \item Construct a proper graph model.
+    \item Determine a set of metrics.
+    \item Implement algorithms to compute the metrics.
+    \item Discover knowledge from the metrics.
+    \item Generate understanding of the problem.
+\end{enumerate}
+
+Canada's domestic air transportation system is a natural example of a complex network.
+Airports and flight routes form a large directed graph that underpins national mobility, emergency response, tourism, and trade.
+Understanding this network structure can reveal which airports function as major hubs, which ones act as bridges between regions, and how strongly the system is segmented into regional communities.
+
+The data source was the OpenFlights airports, airlines, and routes data set.
+Two tables we re central to this project:
+\begin{itemize}
+    \item \textbf{airports.csv}: global list of airports with codes, names, cities, countries, and geographic coordinates.
+    \item \textbf{routes.csv}: global list of routes with airline, source airport, and destination airport fields.
+\end{itemize}
+Only entries relevant to Canada were retained.
+
+\section{Step 2: Constructed a Proper Graph Model}
+
+\subsection{Data Cleaning and Filtering}
+
+All preprocessing is carried out in Python using \texttt{pandas}.
+The airports table is first filtered to rows with \texttt{Country = "Canada"}, producing 430 Canadian airports.
+For each airport, an identifier code is chosen: the IATA code when present, otherwise the ICAO code.
+This code becomes the node label in the network.
+
+The routes table is then filtered to rows where both the source and destination airport codes appear in the Canadian airport list.
+This step keeps only Canada--Canada routes and excludes international connections.
+After this filtering and the removal of self--loops (routes where an airport appears as both source and destination), 828 directed Canada--Canada route records remain.
+
+Not all 430 Canadian airports actually appear in the filtered routes table.
+Remote or inactive airports may have no domestic routes in this data snapshot.
+Consequently, when the graph is built from the routes, 381 airports participate in at least one Canada--Canada route; the other airports remain in the cleaned airport table but are not nodes in the analytic network.
+
+\subsection{Graph Construction and Edge Weights}
+
+A directed graph is built using \texttt{NetworkX DiGraph()}.
+Each of the 381 active Canadian airports becomes a node with attributes:
+name, city, country, latitude, and longitude.
+
+Multiple airlines may operate the same ordered airport pair.
+To avoid parallel edges and still encode multi--carrier connectivity, all routes between a given ordered pair are aggregated into a single directed edge whose weight equals the number of distinct airlines serving that pair.
+The final directed network therefore contains 381 nodes and 828 weighted edges.
+
+\subsection{Giant Weakly Connected Component}
+
+The full directed graph has many weakly connected components.
+Weak components are computed by ignoring edge directions and finding connected components in the underlying undirected graph.
+The largest such component, the \emph{giant weakly connected component} (GWCC), contains 204 nodes and 826 directed edges.
+
+Analysis of path--based metrics such as closeness, betweenness, and average shortest path length is restricted to the GWCC.
+This focus avoids distortions from tiny isolated components while still covering the main backbone of Canadian air travel.
+
+\subsection{Network Visualization}
+
+The Canadian air route network is visualized using Cytoscape.
+The cleaned edge list is imported as a directed network, the node table is imported as node attributes, and a force--directed layout is applied.
+Node size is mapped to degree, so hubs appear larger, and edge width is mapped to airline--count weights.
+
+Figure~\ref{fig:network} shows the resulting visualization of the Canadian air route network.
+The dense central region corresponds to the GWCC; small clusters on the periphery represent minor components.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.8\textwidth]{figures/fig_canadian_network.png}
+\caption{Cytoscape visualization of the Canadian air route network.
+Nodes represent Canadian airports and edges represent directed Canada--Canada routes.}
+\label{fig:network}
+\end{figure}
+
+
+
+\section{Step 3: Determined a Set of Metrics}
+
+Two families of metrics are selected.
+
+\subsection{Global Structural Metrics}
+
+For the directed graph and its GWCC, the following quantities are measured:
+\begin{itemize}
+    \item Number of nodes and edges.
+    \item Number of weakly connected components and the size of the GWCC.
+    \item Directed edge density.
+    \item Reciprocity, i.e., the fraction of edges that are part of a bidirectional pair.
+    \item Average shortest path length on the undirected version of the GWCC.
+\end{itemize}
+
+These metrics describe how sparse or dense the network is, how fragmented it is into components, and how many hops are typically required to travel between airports in the main backbone.
+
+\subsection{Node-Level Metrics and Communities}
+
+To characterize the roles of individual airports, four centrality measures are chosen:
+\begin{itemize}
+    \item \textbf{Degree centrality} (in, out, and total) for traffic volume and local connectivity.
+    \item \textbf{Closeness centrality} for accessibility, via average shortest path distance to all other nodes in the GWCC.
+    \item \textbf{Betweenness centrality} for brokerage, counting how often an airport lies on shortest paths between other airports.
+    \item \textbf{Eigenvector centrality} for influence, rewarding connections to already well--connected airports.
+\end{itemize}
+
+In addition, the Louvain modularity algorithm is used to detect communities in the undirected GWCC, both in an unweighted version and a version that uses airline--count edge weights.
+This allows the project to examine whether Canadian airports naturally cluster into geographical or operational regions.
+
+\section{Step 4: Implemented Algorithms to Compute the Metrics}
+
+All metrics are implemented in Python.
+
+\subsection{Tools and Scripts}
+
+\begin{itemize}
+    \item \textbf{pandas} is used to load and clean CSV files, perform filtering, and export intermediate tables.
+    \item \textbf{NetworkX} is used to construct the directed graph, extract the GWCC, compute structural metrics, and calculate centralities.
+    \item \textbf{python-louvain} provides the Louvain modularity algorithm for community detection.
+\end{itemize}
+
+The workflow is organized into separate scripts:
+\begin{description}
+    \item[Data preparation:] loads airports and routes, filters to Canada, removes self--loops, aggregates edges, and writes \texttt{canada\_airports.csv} and \texttt{canada\_routes\_weighted.csv}.
+    \item[Core structure:] rebuilds the graph, extracts the GWCC, and computes node/edge counts, component counts, density, reciprocity, and average shortest path length.
+    \item[Centralities:] computes degree, closeness, betweenness, and eigenvector centralities on the GWCC and exports per--airport tables and top--10 rankings.
+    \item[Communities:] runs Louvain in unweighted and weighted modes, exports community labels for each airport, and summarises community sizes.
+\end{description}
+
+This modular design ensures that all figures and tables in the report can be regenerated by re-running the scripts on the same raw data.
+
+\section{Step 5: Discovered Knowledge from the Metrics}
+
+\subsection{Core Structure of the Network}
+
+Table~\ref{tab:structure} summarises the main structural metrics.
+
+\begin{table}[h]
+\centering
+\begin{tabular}{l r}
+\toprule
+Quantity & Value \\
+\midrule
+Total nodes (all components) & 381 \\
+Total edges (all components) & 828 \\
+Number of weak components    & 177 \\
+Nodes in GWCC                & 204 \\
+Edges in GWCC                & 826 \\
+Directed density             & $\approx 0.006$ \\
+Reciprocity                  & $\approx 0.095$ \\
+Average shortest path (GWCC, undirected) & $\approx 4.1$ \\
+\bottomrule
+\end{tabular}
+\caption{Core structural metrics for the Canadian air route network.}
+\label{tab:structure}
+\end{table}
+
+The network is quite sparse, with density around $0.006$, which is expected for a spatial transportation system where each airport serves a limited set of destinations.
+An average shortest path length of about four hops on the GWCC indicates that, once inside the main backbone, airports are relatively well connected.
+At the same time, the presence of 177 weak components shows that many small airports remain marginal or disconnected from the backbone.
+
+\subsection{Hubs Identified by Degree Centrality}
+
+Degree centrality exposes the major volume hubs.
+Table~\ref{tab:degree} lists the top three airports by total degree centrality in the GWCC.
+
+\begin{table}[h]
+\centering
+\begin{tabular}{l l l r r r}
+\toprule
+Rank & Code & City & Total & In & Out \\
+\midrule
+1 & YVR & Vancouver & 67 & 34 & 33 \\
+2 & YYC & Calgary   & 63 & 32 & 31 \\
+3 & YYZ & Toronto   & 58 & 29 & 29 \\
+\bottomrule
+\end{tabular}
+\caption{Top three airports by total degree centrality on the GWCC.}
+\label{tab:degree}
+\end{table}
+
+Vancouver (YVR), Calgary (YYC), and Toronto (YYZ) clearly dominate the degree rankings.
+They serve as national gateways that connect many other airports directly, making them central for traffic volume and route diversity.
+
+\subsection{Bridges Identified by Betweenness Centrality}
+
+Betweenness centrality highlights airports that lie on many shortest paths between other airports.
+Table~\ref{tab:betweenness} shows the top three by betweenness centrality.
+
+\begin{table}[h]
+\centering
+\begin{tabular}{l l l l}
+\toprule
+Rank & Code & City & Betweenness \\
+\midrule
+1 & YUL & Montreal  & 0.2876 \\
+2 & YWG & Winnipeg  & 0.2249 \\
+3 & YYZ & Toronto   & 0.1937 \\
+\bottomrule
+\end{tabular}
+\caption{Top three airports by betweenness centrality on the GWCC.}
+\label{tab:betweenness}
+\end{table}
+
+Montreal (YUL) and Winnipeg (YWG) emerge as important brokers between regions.
+Even though their total degree is lower than that of Vancouver and Calgary, they sit on many shortest paths connecting western and eastern parts of the network.
+Toronto appears as both a high--degree hub and a high--betweenness bridge, reinforcing its central role.
+
+\subsection{Communities Revealed by Louvain Modularity}
+
+The Louvain algorithm on the undirected GWCC yields a modularity of approximately $Q = 0.623$ with nine communities.
+Using airline--count edge weights yields a very similar modularity of about $Q = 0.621$ and nearly identical community assignments.
+
+Table~\ref{tab:communities} reports the sizes of the nine communities in the unweighted case.
+
+\begin{table}[h]
+\centering
+\begin{tabular}{l r}
+\toprule
+Community ID & Size (airports) \\
+\midrule
+4 & 55 \\
+2 & 27 \\
+1 & 25 \\
+8 & 23 \\
+7 & 16 \\
+0 & 16 \\
+5 & 13 \\
+3 & 12 \\
+6 & 7  \\
+\bottomrule
+\end{tabular}
+\caption{Sizes of Louvain communities in the GWCC (unweighted).}
+\label{tab:communities}
+\end{table}
+
+The largest community of 55 airports contains the main hubs and many of their neighbours, forming a national backbone cluster.
+Medium--sized communities in the 23--27 node range likely correspond to dense regional subnetworks, such as western or northern corridors.
+The high modularity value indicates that these communities are much more internally connected than one would expect by chance.
+
+\section{Step 6: Generate Understanding of the Problem}
+
+Taken together, the metrics provide a coherent understanding of Canada's domestic air route network.
+
+\textbf{First}, the hub analysis shows a clear hierarchy.
+\textbf{Vancouver, Calgary, and Toronto} dominate the network by degree and are responsible for a large fraction of direct connections.
+Disruptions at these airports would have a strong impact on national connectivity.
+
+\textbf{Second}, betweenness centrality reveals that\textbf{ Montreal and Winnipeg} play special brokerage roles.
+They connect otherwise distant regions and appear on many shortest routes between airports.
+These airports are important for network cohesion even if their sheer number of connections is lower than that of the biggest hubs.
+
+\textbf{Third}, community detection demonstrates that the network is not homogeneous.
+Strong modularity and multiple sizeable communities indicate that airports cluster into geographic or operational regions.
+Understanding these clusters can help reason about regional resilience: for example, whether a region relies heavily on a single bridge airport or has multiple alternative connections.
+
+\textbf{Finally}, the combination of a relatively short average path length within the GWCC and the large number of small components suggests a mixed picture of efficiency and isolation.
+For airports inside the backbone, travel across the network requires only a few hops.
+For airports outside it, connectivity may be limited or absent in the data, reflecting the challenges of serving remote communities.
+
+\clearpage
+\section*{Conclusion}
+
+This project followed the six--step workflow for complex network analysis on Canada's air route system.
+Starting from raw OpenFlights data, it constructed a directed, weighted airport network, selected suitable structural and centrality metrics, implemented them in Python, and used the results to identify hubs, bridges, and regional communities.
+The findings illustrate how standard tools from network science can turn real transportation data into interpretable insights about connectivity, brokerage, and segmentation in a national infrastructure.
+
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}
